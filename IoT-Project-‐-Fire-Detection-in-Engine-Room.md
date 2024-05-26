@@ -1,6 +1,3 @@
-**Group Name:**
-FiDet
-
 **Group Members:**
 1. M. Furkan Sapmaz
 2. Ibrahim Hamid Sarray Abdalla
